@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#111b22">
+<title>ARCADIA — City Explorer</title>
+</head>
+<body>
+<div id="game">
+  <div id="hud">
+    <header class="top">
+      <div class="pill">مرحله <b id="level">۱</b></div>
+      <div class="pill">نشان‌ها <b id="score">۰ / ۸</b></div>
+      <div class="pill">وضعیت <b id="status">آماده</b></div>
+    </header>
+    <div id="objective">نشان‌های نورانی شهر را پیدا کن</div>
+    <div id="toast"></div>
+    <div id="mobile">
+      <div id="stick"><div id="knob"></div></div>
+      <button id="jump">پرش</button>
+      <button id="run">دویدن</button>
+      <div id="lookHint">برای چرخاندن دوربین، سمت راست صفحه را بکش</div>
+    </div>
+    <div id="startScreen">
+      <section class="panel">
+        <div class="eyebrow">THIRD-PERSON 3D ADVENTURE</div>
+        <h1>ARCADIA <span>CITY EXPLORER</span></h1>
+        <p>یک شهر سه‌بعدی را کشف کن، بدو، بپر و نشان‌های نورانی را جمع‌آوری کن.</p>
+        <button id="start">شروع ماجراجویی</button>
+        <small>کامپیوتر: WASD برای حرکت، Shift برای دویدن، Space برای پرش، ماوس برای دوربین<br>موبایل: جوی‌استیک، دکمه پرش و دویدن</small>
+      </section>
+    </div>
+    <div id="complete" class="hidden">
+      <section class="panel compact">
+        <div class="eyebrow">MISSION COMPLETE</div>
+        <h2>آفرین! شهر را کشف کردی</h2>
+        <p>همه نشان‌ها جمع‌آوری شدند.</p>
+        <button id="again">بازی دوباره</button>
+      </section>
+    </div>
+  </div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

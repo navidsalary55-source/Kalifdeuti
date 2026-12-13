@@ -1,0 +1,1 @@
+Optional: place a properly licensed hero.glb in this folder. It should contain a humanoid rig and animation clips. The game loads it automatically; otherwise it uses the built-in procedural articulated character.
